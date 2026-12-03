@@ -2,20 +2,20 @@
   "manifestVersion": 1,
   "checkIntervalSec": 300,
   "package": {
-    "version": 3,
+    "version": 2,
     "file": "doohit-content.zip",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/ouh5akg16c3qvrm6rmbpo/doohit-content.zip?rlkey=qnm7yk3asxixtgas2xx8phu9t&st=zi7qhnkn&dl=1",
-    "size": 35148632,
-    "sha256": "792fb0f2d38aff6f2fb0eed352118d2dbb75c84d6315f4d253302320625407e3",
-    "scheduleVersion": 4
+    "url": "https://dl.dropboxusercontent.com/scl/fi/cfnyye5ohcqyq4e7ii433/doohit-content.zip?rlkey=5nicoi9dsopasz9ly3dsq665j&st=rs07cjze&dl=1",
+    "size": 35148371,
+    "sha256": "417fb7c8f33d20e5928c0ee607b810764642f2c78aff13e3edd0a6ae520b9450",
+    "scheduleVersion": 3
   },
   "schedule": {
-    "version": 4,
+    "version": 3,
     "file": "schedule.json",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/iai1yod4tbp18wdd9dgwy/schedule.json?rlkey=9e69c3hx5bvhoq6ujj53nq07n&st=yae6jjwc&dl=1",
-    "size": 1289,
-    "sha256": "3ffb89c102d15fb0cef14b9af61b70c2f62596cf108aba27b225eb03eb42c3ee"
+    "url": "https://dl.dropboxusercontent.com/scl/fi/2zpf68pu43wngd97kv6px/schedule.json?rlkey=nt2noi8k3v3c88v6zyi8mlj86&st=23ij045b&dl=1",
+    "size": 1025,
+    "sha256": "8072ed4b4aa8e2762665820b22504a35679a8a6caf2b6eb6f9fd0952277c100a"
   },
   "publishedAt": "2026-12-03T12:00:00Z",
-  "notes": "V1.3: INVALID on purpose; devices must refuse it and keep playing V1.2"
+  "notes": "V1.2: new package (v2): Breeze Mobile ad, changed banner (schedule v3)"
 }
