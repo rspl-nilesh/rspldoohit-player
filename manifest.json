@@ -1,22 +1,22 @@
 {
-  "release": "V1.2",
+  "release": "V1.0",
   "manifestVersion": 1,
   "checkIntervalSec": 300,
   "package": {
-    "version": 2,
+    "version": 1,
     "file": "doohit-content.zip",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/cfnyye5ohcqyq4e7ii433/doohit-content.zip?rlkey=5nicoi9dsopasz9ly3dsq665j&st=rs07cjze&dl=1",
-    "size": 35148371,
-    "sha256": "417fb7c8f33d20e5928c0ee607b810764642f2c78aff13e3edd0a6ae520b9450",
-    "scheduleVersion": 3
+    "url": "https://dl.dropboxusercontent.com/scl/fi/38aerbkgohvnb8zklrzuj/doohit-content.zip?rlkey=8t390zwettuhb47wnt7i7dj3u&st=v7ge1wgx&dl=1",
+    "size": 34064291,
+    "sha256": "efbd52dd739b0093a83db6d0da47dc9cc92de4747a4c5121d68fbdebc2c7222d",
+    "scheduleVersion": 1
   },
   "schedule": {
-    "version": 3,
+    "version": 1,
     "file": "schedule.json",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/2zpf68pu43wngd97kv6px/schedule.json?rlkey=nt2noi8k3v3c88v6zyi8mlj86&st=23ij045b&dl=1",
-    "size": 1025,
-    "sha256": "8072ed4b4aa8e2762665820b22504a35679a8a6caf2b6eb6f9fd0952277c100a"
+    "url": "https://dl.dropboxusercontent.com/scl/fi/a5k15ecz0p41ddolqru4h/schedule.json?rlkey=160w1o2tm01qyndhq86cx0lgq&st=34qg88r4&dl=1",
+    "size": 1287,
+    "sha256": "1475c78fda685fcfda9c48883b516edeaed80db16b1e2df33c697801b2a0762f"
   },
-  "publishedAt": "2026-12-03T12:00:00Z",
-  "notes": "V1.2: new package (v2): Breeze Mobile ad, changed banner (schedule v3)"
+  "publishedAt": "2026-12-03T07:16:39Z",
+  "notes": "Test release 1: baseline, today's demo content (package v1, schedule v1)"
 }
