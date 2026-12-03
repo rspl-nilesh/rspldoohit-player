@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "layout": "main-side-banner",
+  "orientation": "landscape",
+  "volume": 0.8,
+  "videoZone": "main",
+  "transition": { "type": "fade", "durationMs": 600 },
+  "screenshots": { "onAdStart": true, "intervalSec": 300 },
+  "zones": {
+    "main": {
+      "playlist": [
+        { "id": "sunny-cola", "vast": "vast/sunny-cola.xml" },
+        { "id": "brand-pod", "vast": "vast/brand-pod.xml" },
+        { "id": "weekend-sale", "vast": "vast/weekend-sale.xml", "durationSec": 8, "repeat": 2 },
+        {
+          "id": "breakfast",
+          "vast": "vast/breakfast.xml",
+          "timeSlots": [{ "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "start": "06:00", "end": "11:00" }]
+        },
+        { "id": "december", "vast": "vast/december.xml", "startDate": "2026-12-01", "endDate": "2026-12-31" },
+        { "id": "expired-offer", "vast": "vast/sunny-cola.xml", "endDate": "2026-11-30" }
+      ],
+      "default": "vast/default-brand.xml"
+    },
+    "side": {
+      "playlist": [
+        { "id": "side-offer", "vast": "vast/side-offer.xml" },
+        { "id": "cafe-menu", "vast": "vast/menu-html.xml" }
+      ],
+      "default": "vast/side-default.xml"
+    },
+    "banner": {
+      "playlist": [{ "id": "ticker", "vast": "vast/ticker-html.xml" }]
+    }
+  }
+}

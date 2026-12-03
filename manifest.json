@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "checkIntervalSec": 60,
+  "package": {
+    "version": 1,
+    "file": "doohit-content-v1.zip",
+    "url": "PASTE-DROPBOX-LINK-OF:doohit-content-v1.zip",
+    "size": 34064291,
+    "sha256": "efbd52dd739b0093a83db6d0da47dc9cc92de4747a4c5121d68fbdebc2c7222d",
+    "scheduleVersion": 1
+  },
+  "schedule": {
+    "version": 1,
+    "file": "schedule-v1.json",
+    "url": "PASTE-DROPBOX-LINK-OF:schedule1.0.json",
+    "size": 1287,
+    "sha256": "1475c78fda685fcfda9c48883b516edeaed80db16b1e2df33c697801b2a0762f"
+  },
+  "publishedAt": "2026-12-03T07:16:39Z",
+  "notes": "Test release 1: baseline, today's demo content (package v1, schedule v1)"
+}
