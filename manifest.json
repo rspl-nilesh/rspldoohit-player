@@ -10,12 +10,12 @@
     "scheduleVersion": 1
   },
   "schedule": {
-    "version": 1,
+    "version": 2,
     "file": "schedule.json",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/a5k15ecz0p41ddolqru4h/schedule.json?rlkey=160w1o2tm01qyndhq86cx0lgq&st=34qg88r4&dl=1",
-    "size": 1287,
-    "sha256": "1475c78fda685fcfda9c48883b516edeaed80db16b1e2df33c697801b2a0762f"
+    "url": "https://dl.dropboxusercontent.com/scl/fi/r8gpoasb0juibb27y854n/schedule.json?rlkey=v3o308n49nfl5w9q73q3d3s96&st=7wodz71u&dl=1",
+    "size": 864,
+    "sha256": "dfb4cb73db7fcfcbd65cdb1f9a7c9da7c7306d0c0daceeaedc6ec618a51eceb0"
   },
-  "publishedAt": "2026-12-03T07:16:39Z",
-  "notes": "Test release 1: baseline, today's demo content (package v1, schedule v1)"
+  "publishedAt": "2026-12-03T12:00:00Z",
+  "notes": "V1.1: schedule only (schedule v2): main + banner layout, no side zone"
 }
