@@ -2,20 +2,20 @@
   "manifestVersion": 1,
   "checkIntervalSec": 300,
   "package": {
-    "version": 1,
+    "version": 2,
     "file": "doohit-content.zip",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/38aerbkgohvnb8zklrzuj/doohit-content.zip?rlkey=8t390zwettuhb47wnt7i7dj3u&st=v7ge1wgx&dl=1",
-    "size": 34064291,
-    "sha256": "efbd52dd739b0093a83db6d0da47dc9cc92de4747a4c5121d68fbdebc2c7222d",
-    "scheduleVersion": 1
+    "url": "https://dl.dropboxusercontent.com/scl/fi/cfnyye5ohcqyq4e7ii433/doohit-content.zip?rlkey=5nicoi9dsopasz9ly3dsq665j&st=rs07cjze&dl=1",
+    "size": 35148371,
+    "sha256": "417fb7c8f33d20e5928c0ee607b810764642f2c78aff13e3edd0a6ae520b9450",
+    "scheduleVersion": 3
   },
   "schedule": {
-    "version": 2,
+    "version": 3,
     "file": "schedule.json",
-    "url": "https://dl.dropboxusercontent.com/scl/fi/r8gpoasb0juibb27y854n/schedule.json?rlkey=v3o308n49nfl5w9q73q3d3s96&st=7wodz71u&dl=1",
-    "size": 864,
-    "sha256": "dfb4cb73db7fcfcbd65cdb1f9a7c9da7c7306d0c0daceeaedc6ec618a51eceb0"
+    "url": "https://dl.dropboxusercontent.com/scl/fi/2zpf68pu43wngd97kv6px/schedule.json?rlkey=nt2noi8k3v3c88v6zyi8mlj86&st=23ij045b&dl=1",
+    "size": 1025,
+    "sha256": "8072ed4b4aa8e2762665820b22504a35679a8a6caf2b6eb6f9fd0952277c100a"
   },
   "publishedAt": "2026-12-03T12:00:00Z",
-  "notes": "V1.1: schedule only (schedule v2): main + banner layout, no side zone"
+  "notes": "V1.2: new package (v2): Breeze Mobile ad, changed banner (schedule v3)"
 }
