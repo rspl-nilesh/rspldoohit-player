@@ -36,7 +36,7 @@ their own version folder.
 ```json
 {
   "manifestVersion": 1,
-  "checkIntervalSec": 60,
+  "checkIntervalSec": 300,
   "package": {
     "version": 1,
     "file": "doohit-content-v1.zip",

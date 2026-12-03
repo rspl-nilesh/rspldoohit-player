@@ -1,10 +1,10 @@
 {
   "manifestVersion": 1,
-  "checkIntervalSec": 60,
+  "checkIntervalSec": 300,
   "package": {
     "version": 1,
     "file": "doohit-content-v1.zip",
-    "url": "PASTE-DROPBOX-LINK-OF:doohit-content-v1.zip",
+    "url": "https://raw.githubusercontent.com/rspl-nilesh/rspldoohit-player/main/V1.0/doohit-content-v1.zip",
     "size": 34064291,
     "sha256": "efbd52dd739b0093a83db6d0da47dc9cc92de4747a4c5121d68fbdebc2c7222d",
     "scheduleVersion": 1
@@ -12,7 +12,7 @@
   "schedule": {
     "version": 1,
     "file": "schedule-v1.json",
-    "url": "PASTE-DROPBOX-LINK-OF:schedule1.0.json",
+    "url": "https://raw.githubusercontent.com/rspl-nilesh/rspldoohit-player/main/V1.0/schedule1.0.json",
     "size": 1287,
     "sha256": "1475c78fda685fcfda9c48883b516edeaed80db16b1e2df33c697801b2a0762f"
   },
