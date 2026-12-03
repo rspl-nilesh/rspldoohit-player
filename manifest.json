@@ -4,7 +4,7 @@
   "package": {
     "version": 1,
     "file": "doohit-content.zip",
-    "url": "https://www.dropbox.com/scl/fi/38aerbkgohvnb8zklrzuj/doohit-content.zip?rlkey=8t390zwettuhb47wnt7i7dj3u&st=v7ge1wgx&dl=1",
+    "url": "https://dl.dropboxusercontent.com/scl/fi/38aerbkgohvnb8zklrzuj/doohit-content.zip?rlkey=8t390zwettuhb47wnt7i7dj3u&st=v7ge1wgx&dl=1",
     "size": 34064291,
     "sha256": "efbd52dd739b0093a83db6d0da47dc9cc92de4747a4c5121d68fbdebc2c7222d",
     "scheduleVersion": 1
@@ -12,7 +12,7 @@
   "schedule": {
     "version": 1,
     "file": "schedule.json",
-    "url": "https://www.dropbox.com/scl/fi/a5k15ecz0p41ddolqru4h/schedule.json?rlkey=160w1o2tm01qyndhq86cx0lgq&st=34qg88r4&dl=1",
+    "url": "https://dl.dropboxusercontent.com/scl/fi/a5k15ecz0p41ddolqru4h/schedule.json?rlkey=160w1o2tm01qyndhq86cx0lgq&st=34qg88r4&dl=1",
     "size": 1287,
     "sha256": "1475c78fda685fcfda9c48883b516edeaed80db16b1e2df33c697801b2a0762f"
   },
