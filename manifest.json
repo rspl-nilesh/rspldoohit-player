@@ -1,4 +1,5 @@
 {
+  "release": "V1.2",
   "manifestVersion": 1,
   "checkIntervalSec": 300,
   "package": {
