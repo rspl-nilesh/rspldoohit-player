@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "checkIntervalSec": 300,
+  "package": {
+    "version": 2,
+    "file": "doohit-content-v2.zip",
+    "url": "PASTE-DROPBOX-LINK-OF:doohit-content-v2.zip",
+    "size": 35148371,
+    "sha256": "417fb7c8f33d20e5928c0ee607b810764642f2c78aff13e3edd0a6ae520b9450",
+    "scheduleVersion": 3
+  },
+  "schedule": {
+    "version": 3,
+    "file": "schedule1.3.json",
+    "url": "PASTE-DROPBOX-LINK-OF:schedule-v3.json",
+    "size": 1025,
+    "sha256": "8072ed4b4aa8e2762665820b22504a35679a8a6caf2b6eb6f9fd0952277c100a"
+  },
+  "publishedAt": "2026-12-03T07:16:40Z",
+  "notes": "Test release 3: new package (v2): new Breeze Mobile video ad, changed banner (schedule v3)"
+}
